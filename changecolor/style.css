@@ -1,0 +1,505 @@
+body{
+    background-color: #14213d;
+    color: antiquewhite;
+}
+
+
+
+#logo{
+    color: #FCA311;
+    font-size: 30px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 800;
+}
+
+#Tittle{
+   text-align: center;
+   color: white;
+    font-size: 20px;
+    font-weight: 700;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#red{
+    width: 100px;
+    height: 50px;
+    font-size: 20px;
+    background: #f0f0f0;
+    color: #333;
+    border: none;
+    padding: 8px 16px;
+    margin: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+#red:hover{
+    background: #ddd;
+}
+
+#orange{
+    width: 100px;
+    height: 50px;
+    font-size: 20px;
+    background: #f0f0f0;
+    color: #333;
+    border: none;
+    padding: 8px 16px;
+    margin: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#orange:hover{
+    background: #ddd;
+}
+
+
+#yellow{
+    width: 100px;
+    height: 50px;
+    font-size: 20px;
+    background: #f0f0f0;
+    color: #333;
+    border: none;
+    padding: 8px 16px;
+    margin: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#yellow:hover{
+    background: #ddd;
+}
+
+
+#green{
+    width: 100px;
+    height: 50px;
+    font-size: 20px;
+    background: #f0f0f0;
+    color: #333;
+    border: none;
+    padding: 8px 16px;
+    margin: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#green:hover{
+    background: #ddd;
+}
+
+
+#blue{
+    width: 100px;
+    height: 50px;
+    font-size: 20px;
+    background: #f0f0f0;
+    color: #333;
+    border: none;
+    padding: 8px 16px;
+    margin: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#blue:hover{
+    background: #ddd;
+}
+#indigo{
+    width: 100px;
+    height: 50px;
+    font-size: 20px;
+    background: #f0f0f0;
+    color: #333;
+    border: none;
+    padding: 8px 16px;
+    margin: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#indigo:hover{
+    background: #ddd;
+}
+
+
+#violet{
+    width: 100px;
+    height: 50px;
+    font-size: 20px;
+    background: #f0f0f0;
+    color: #333;
+    border: none;
+    padding: 8px 16px;
+    margin: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#violet:hover{
+    background: #ddd;
+}
+
+
+
+
+
+#pink{
+    width: 100px;
+    height: 50px;
+    font-size: 20px;
+    background: #f0f0f0;
+    color: #333;
+    border: none;
+    padding: 8px 16px;
+    margin: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#pink:hover{
+    background: #ddd;
+}
+
+
+
+
+
+
+#purple{
+    width: 100px;
+    height: 50px;
+    font-size: 20px;
+    background: #f0f0f0;
+    color: #333;
+    border: none;
+    padding: 8px 16px;
+    margin: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#purple:hover{
+    background: #ddd;
+}
+
+
+
+
+
+
+#teal{
+    width: 100px;
+    height: 50px;
+    font-size: 20px;
+    background: #f0f0f0;
+    color: #333;
+    border: none;
+    padding: 8px 16px;
+    margin: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#teal:hover{
+    background: #ddd;
+}
+
+
+
+
+
+
+#cyan{
+    width: 100px;
+    height: 50px;
+    font-size: 20px;
+    background: #f0f0f0;
+    color: #333;
+    border: none;
+    padding: 8px 16px;
+    margin: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#cyan:hover{
+    background: #ddd;
+}
+
+
+
+
+
+
+#magenta{
+    width: 100px;
+    height: 50px;
+    font-size: 20px;
+    background: #f0f0f0;
+    color: #333;
+    border: none;
+    padding: 8px 16px;
+    margin: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#magenta:hover{
+    background: #ddd;
+}
+
+
+
+
+
+
+#lime{
+    width: 100px;
+    height: 50px;
+    font-size: 20px;
+    background: #f0f0f0;
+    color: #333;
+    border: none;
+    padding: 8px 16px;
+    margin: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#lime:hover{
+    background: #ddd;
+}
+
+
+
+
+
+
+#brown{
+    width: 100px;
+    height: 50px;
+    font-size: 20px;
+    background: #f0f0f0;
+    color: #333;
+    border: none;
+    padding: 8px 16px;
+    margin: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#brown:hover{
+    background: #ddd;
+}
+
+
+
+
+
+
+#black{
+    width: 100px;
+    height: 50px;
+    font-size: 20px;
+    background: #f0f0f0;
+    color: #333;
+    border: none;
+    padding: 8px 16px;
+    margin: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#black:hover{
+    background: #ddd;
+}
+
+
+
+
+
+
+#white{
+    width: 100px;
+    height: 50px;
+    font-size: 20px;
+    background: #f0f0f0;
+    color: #333;
+    border: none;
+    padding: 8px 16px;
+    margin: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#white:hover{
+    background: #ddd;
+}
+
+#gray{
+    width: 100px;
+    height: 50px;
+    font-size: 20px;
+    background: #f0f0f0;
+    color: #333;
+    border: none;
+    padding: 8px 16px;
+    margin: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#gray:hover{
+    background: #ddd;
+}
+
+#silver{
+    width: 100px;
+    height: 50px;
+    font-size: 20px;
+    background: #f0f0f0;
+    color: #333;
+    border: none;
+    padding: 8px 16px;
+    margin: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#silver:hover{
+    background: #ddd;
+}
+
+
+#gold{
+    width: 100px;
+    height: 50px;
+    font-size: 20px;
+    background: #f0f0f0;
+    color: #333;
+    border: none;
+    padding: 8px 16px;
+    margin: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#gold:hover{
+    background: #ddd;
+}
+
+#coral{
+    width: 100px;
+    height: 50px;
+    font-size: 20px;
+    background: #f0f0f0;
+    color: #333;
+    border: none;
+    padding: 8px 16px;
+    margin: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#coral:hover{
+    background: #ddd;
+}
+
+#crimson{
+    width: 100px;
+    height: 50px;
+    font-size: 20px;
+    background: #f0f0f0;
+    color: #333;
+    border: none;
+    padding: 8px 16px;
+    margin: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#crimson:hover{
+    background: #ddd;
+}
+
+
+#navy{
+    width: 100px;
+    height: 50px;
+    font-size: 20px;
+    background: #f0f0f0;
+    color: #333;
+    border: none;
+    padding: 8px 16px;
+    margin: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#navy:hover{
+    background: #ddd;
+}
+
+
+#olive{
+    width: 100px;
+    height: 50px;
+    font-size: 20px;
+    background: #f0f0f0;
+    color: #333;
+    border: none;
+    padding: 8px 16px;
+    margin: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#olive:hover{
+    background: #ddd;
+}
+
+
+#maroon{
+    width: 100px;
+    height: 50px;
+    font-size: 20px;
+    background: #f0f0f0;
+    color: #333;
+    border: none;
+    padding: 8px 16px;
+    margin: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#maroon:hover{
+    background: #ddd;
+}
+
+
+#turquoise{
+    width: 120px;
+    height: 50px;
+    font-size: 20px;
+    background: #f0f0f0;
+    color: #333;
+    border: none;
+    padding: 8px 16px;
+    margin: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#turquoise:hover{
+    background: #ddd;
+}
+
+
+
+
+
+
+
+
